@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ORG/.github/main/profile/vaachak-platform-banner.svg" alt="ORG banner" width="100%">
+</p>
 # Vaachak Platform
 
 Vaachak Platform is an open-source reading ecosystem built for people who want calm, focused, privacy-first reading experiences across modern devices.
