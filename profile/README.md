@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ORG/.github/main/profile/vaachak-platform-banner.svg" alt="ORG banner" width="100%">
+  <img src="https://raw.githubusercontent.com/vaachak-platform/.github/main/profile/vaachak-platform-banner.svg" alt="ORG banner" width="100%">
 </p>
 # Vaachak Platform
 
